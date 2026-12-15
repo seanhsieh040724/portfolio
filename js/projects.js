@@ -8,6 +8,7 @@ window.PROJECTS = [
       zh: "放在廚房或健身角的飲料機，用同一個螢幕選蛋白飲、電解水或能量飲。外殼是玫瑰金圓柱，尺寸 28 × 20 × 34 cm。",
       en: "A drink maker for the kitchen or a workout corner. One screen chooses a protein shake, electrolyte water, or an energy drink. Rose-gold cylinder, 28 × 20 × 34 cm.",
     },
+    hero: "works/hero/aura.png",
     images: ["works/aura/01.jpg"],
   },
   {
@@ -19,6 +20,7 @@ window.PROJECTS = [
       zh: "磁吸模組分成水瓶、手機與配件。可以吸在器材或金屬柱上，也可以拆開，依當天要帶的東西重組。67 × 15 × 11 cm。",
       en: "Magnetic modules for a bottle, a phone, and accessories. They attach to equipment or a metal post, and come apart to match what you carry that day. 67 × 15 × 11 cm.",
     },
+    hero: "works/hero/snapbox.png",
     images: ["works/snapbox/01.jpg"],
   },
   {
@@ -30,6 +32,7 @@ window.PROJECTS = [
       zh: "八邊形鈴片放在地上也不容易滾走，握把依較小的手設計。表面是柔和金屬色，讓器材留在家裡也不突兀。24 × 12 × 9 cm。",
       en: "Octagonal ends stay put on the floor. The grip is sized for a smaller hand, and the softer metal finish belongs in a home. 24 × 12 × 9 cm.",
     },
+    hero: "works/hero/octa.png",
     images: ["works/octa/01.jpg"],
   },
   {
@@ -41,6 +44,7 @@ window.PROJECTS = [
       zh: "以花朵包住蜂巢的關係做造型。機身可拆開看濾網、風扇與風路，按鈕切換定時、擺頭與風速。",
       en: "The body is a flower closing around a hive. It opens into filter, fan, and airway, with controls for a timer, oscillation, and fan speed.",
     },
+    hero: "works/hero/blossom.png",
     images: ["works/blossom/01.jpg"],
   },
   {
@@ -52,6 +56,7 @@ window.PROJECTS = [
       zh: "操作收成三個觸控：音量減、電源、音量加。圓柱外殼 100 × 100 × 65 mm，充電是 Type-C。",
       en: "Three touch marks do the work: volume down, power, volume up. A 100 × 100 × 65 mm cylinder, charged over USB-C.",
     },
+    hero: "works/hero/mezzanine.png",
     images: ["works/mezzanine/01.jpg", "works/mezzanine/02.jpg"],
   },
   {
@@ -63,6 +68,7 @@ window.PROJECTS = [
       zh: "把動作示範、訓練紀錄、課表、肌群統計、熱量與食物分析，以及 AI 教練收在同一個 App。介面是黑與螢光綠，記錄重量、次數和組間休息時可以一眼操作。",
       en: "Exercise demos, workout logs, plans, muscle-group volume, calorie and food analysis, and an AI coach sit in one app. The black and fluorescent-green interface keeps weight, reps, and rest time easy to log.",
     },
+    hero: "works/hero/yebadi.png",
     layout: "screens",
     images: [
       "works/yebadi/01.png",
@@ -85,7 +91,7 @@ window.PROJECTS = [
       zh: "把救援決策、調度與現場資訊收成一套系統，並做成可展示的介面、展場與載具模型。金點新秀入圍。",
       en: "A rescue system for decisions, dispatch, and field information, shown as an interface, an exhibition, and a vehicle model. Young Pin nomination.",
     },
-    hero: "works/aceris/model/01.jpg",
+    hero: "works/hero/aceris.png",
     sections: [
       {
         title: { zh: "介面", en: "Interface" },
