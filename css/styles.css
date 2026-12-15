@@ -359,8 +359,12 @@ button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer
 .boards { display: grid; gap: 16px; }
 .boards.pair { grid-template-columns: 1fr 1fr; gap: 10px; }
 .boards.pair img { height: 180px; object-fit: cover; object-position: center; }
-.boards.screens { grid-template-columns: 1fr 1fr; gap: 16px; }
-.boards.screens img { height: auto; background: #000; }
+.boards.screens {
+  grid-template-columns: repeat(3, 180px);
+  gap: 12px;
+  justify-content: start;
+}
+.boards.screens img { width: 180px; height: auto; background: #000; }
 
 .about {
   display: grid;
@@ -412,13 +416,15 @@ button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer
   .lede,
   .case,
   .boards.pair,
-  .boards.screens,
   .about,
   .intro { grid-template-columns: 1fr; }
   .lede-aside { text-align: left; }
   .about { grid-template-columns: 1fr; }
   .about img { width: 140px; height: 172px; }
   .boards.pair img { height: 160px; }
+  .boards.screens,
+  .boards.screens img { width: 100%; }
+  .boards.screens { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .mast h1 { letter-spacing: 0.1em; }
 }
 
