@@ -33,6 +33,10 @@ function applyStaticLang() {
 
 function cover(project) {
   if (project.hero) return project.hero;
+  return sheet(project);
+}
+
+function sheet(project) {
   if (project.images && project.images.length) return project.images[0];
   return project.sections[0].images[0];
 }
@@ -102,7 +106,7 @@ document.getElementById("hero-frame").addEventListener("click", () => {
 
 function renderCases() {
   document.getElementById("cases").innerHTML = window.PROJECTS.map((project, index) => {
-    const lead = cover(project);
+    const lead = sheet(project);
     const screens = project.layout === "screens";
     const extra = project.sections
       ? project.sections
