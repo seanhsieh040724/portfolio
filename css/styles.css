@@ -159,19 +159,26 @@ button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer
 
 .hero-frame {
   position: relative;
+  height: min(64vh, 640px);
+  overflow: hidden;
   background: #fff;
   cursor: pointer;
 }
 
+.hero-track,
+.slide { height: 100%; }
 .slide { display: none; }
 .slide.is-on {
   display: block;
+  width: 100%;
   animation: hero-in 420ms ease;
 }
 
 .slide img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 
 @keyframes hero-in {
