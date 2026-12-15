@@ -133,7 +133,7 @@ function renderCases() {
           <p class="summary">${t(project.summary)}</p>
         </div>
         <div class="case-visual">
-          ${screens ? boardMarkup(project.images, project.title, "screens") : `<img src="${lead}" alt="${project.title}" />`}
+          ${screens ? boardMarkup(project.images, project.title, "screens") : `${project.sections && project.hero ? `<img src="${project.hero}" alt="${project.title}" />` : ""}<img src="${lead}" alt="${project.title}" />`}
           ${project.sections || screens || !project.images || project.images.length < 2 ? "" : extra}
         </div>
         ${project.sections ? `<div class="case-more">${extra}</div>` : ""}
