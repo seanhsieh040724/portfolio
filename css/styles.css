@@ -159,10 +159,14 @@ button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer
 
 .hero-frame {
   position: relative;
+  aspect-ratio: 2800 / 1980;
+  overflow: hidden;
   background: #fff;
   cursor: pointer;
 }
 
+.hero-track,
+.slide.is-on { height: 100%; }
 .slide { display: none; }
 .slide.is-on {
   display: block;
@@ -172,7 +176,9 @@ button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer
 
 .slide img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 
 @keyframes hero-in {
@@ -182,7 +188,8 @@ button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer
 
 .hero-arrow {
   position: absolute;
-  top: calc(min(1160px, 90vw) * 1980 / 5600 - 23px);
+  top: 50%;
+  margin-top: -23px;
   z-index: 2;
   width: 42px;
   height: 46px;
