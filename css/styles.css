@@ -359,6 +359,8 @@ button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer
 .boards { display: grid; gap: 16px; }
 .boards.pair { grid-template-columns: 1fr 1fr; gap: 10px; }
 .boards.pair img { height: 180px; object-fit: cover; object-position: center; }
+.boards.screens { grid-template-columns: 1fr 1fr; gap: 16px; }
+.boards.screens img { height: auto; background: #000; }
 
 .about {
   display: grid;
@@ -410,6 +412,7 @@ button { font: inherit; background: none; border: 0; padding: 0; cursor: pointer
   .lede,
   .case,
   .boards.pair,
+  .boards.screens,
   .about,
   .intro { grid-template-columns: 1fr; }
   .lede-aside { text-align: left; }

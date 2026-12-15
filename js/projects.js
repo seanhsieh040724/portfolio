@@ -1,5 +1,27 @@
 window.PROJECTS = [
   {
+    id: "yebadi",
+    group: { zh: "UI/UX", en: "UI/UX" },
+    title: "耶巴蒂",
+    subtitle: { zh: "健身 App 介面", en: "Fitness app interface" },
+    summary: {
+      zh: "把動作示範、訓練紀錄、課表、肌群統計、熱量與食物分析，以及 AI 教練收在同一個 App。介面是黑與螢光綠，記錄重量、次數和組間休息時可以一眼操作。",
+      en: "Exercise demos, workout logs, plans, muscle-group volume, calorie and food analysis, and an AI coach sit in one app. The black and fluorescent-green interface keeps weight, reps, and rest time easy to log.",
+    },
+    layout: "screens",
+    images: [
+      "works/yebadi/01.png",
+      "works/yebadi/02.png",
+      "works/yebadi/03.png",
+      "works/yebadi/04.png",
+      "works/yebadi/05.png",
+      "works/yebadi/06.png",
+      "works/yebadi/07.png",
+      "works/yebadi/08.png",
+      "works/yebadi/09.png",
+    ],
+  },
+  {
     id: "aura",
     group: { zh: "居家健身", en: "Home fitness" },
     title: "AURA",
@@ -53,17 +75,6 @@ window.PROJECTS = [
       en: "Three touch marks do the work: volume down, power, volume up. A 100 × 100 × 65 mm cylinder, charged over USB-C.",
     },
     images: ["works/mezzanine/01.jpg", "works/mezzanine/02.jpg"],
-  },
-  {
-    id: "heatmate",
-    group: { zh: "桌上與戶外", en: "Desk and outdoors" },
-    title: "HeatMate",
-    subtitle: { zh: "極地登山加熱飲水裝置", en: "Alpine heated drink system" },
-    summary: {
-      zh: "在低溫環境把雪加熱成飲用水。底座加熱，軟管送到吸水口，單手可以操作。",
-      en: "Turns snow into drinking water in the cold. The base heats it, a tube carries it to the mouthpiece, and it can be used with one hand.",
-    },
-    images: ["works/heatmate/01.jpg"],
   },
   {
     id: "aceris",

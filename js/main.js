@@ -11,7 +11,7 @@ const heroFocus = {
   octa: "center 16%",
   blossom: "center 40%",
   mezzanine: "center 46%",
-  heatmate: "center 42%",
+  yebadi: "center",
   aceris: "center",
 };
 
@@ -37,11 +37,12 @@ function cover(project) {
   return project.sections[0].images[0];
 }
 
-function boardMarkup(images, title, pair) {
+function boardMarkup(images, title, layout) {
+  const kind = layout === "pair" || layout === "screens" ? ` ${layout}` : "";
   const cards = images
     .map((src) => `<img src="${src}" alt="${title}" loading="lazy" />`)
     .join("");
-  return `<div class="boards${pair ? " pair" : ""}">${cards}</div>`;
+  return `<div class="boards${kind}">${cards}</div>`;
 }
 
 let heroBuilt = false;
@@ -102,19 +103,23 @@ document.getElementById("hero-frame").addEventListener("click", () => {
 function renderCases() {
   document.getElementById("cases").innerHTML = window.PROJECTS.map((project, index) => {
     const lead = cover(project);
+    const screens = project.layout === "screens";
     const extra = project.sections
       ? project.sections
           .map((section) => {
             const images = section.images.filter((src) => src !== lead);
             if (!images.length) return "";
+            const layout = section.layout === "pair" || section.title.zh === "載具模型" ? "pair" : "";
             return `
             <div class="block">
               <h4>${t(section.title)}</h4>
-              ${boardMarkup(images, project.title, section.layout === "pair" || section.title.zh === "載具模型")}
+              ${boardMarkup(images, project.title, layout)}
             </div>`;
           })
           .join("")
-      : boardMarkup(project.images.slice(1), project.title, false);
+      : screens
+        ? ""
+        : boardMarkup(project.images.slice(1), project.title, "");
     return `
       <article class="case reveal" id="case-${project.id}">
         <div class="case-copy">
@@ -124,8 +129,8 @@ function renderCases() {
           <p class="summary">${t(project.summary)}</p>
         </div>
         <div class="case-visual">
-          <img src="${lead}" alt="${project.title}" />
-          ${project.sections || !project.images || project.images.length < 2 ? "" : extra}
+          ${screens ? boardMarkup(project.images, project.title, "screens") : `<img src="${lead}" alt="${project.title}" />`}
+          ${project.sections || screens || !project.images || project.images.length < 2 ? "" : extra}
         </div>
         ${project.sections ? `<div class="case-more">${extra}</div>` : ""}
       </article>`;
